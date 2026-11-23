@@ -5,7 +5,7 @@ The following is an example of how to use the [NYTimes
 API](https://developer.nytimes.com/) to get a list of articles related
 to a particular term. Here we are searching articles that include the
 term `"health"`, and that were published up to seven days ago since
-2026-11-16.
+2026-11-23.
 
 ``` r
 # Preparing a function to use the GET method with the NYTimes API
@@ -83,25 +83,25 @@ colnames(tab) <- c("Keyword", "# Articles")
 knitr::kable(tab, row.names = FALSE)
 ```
 
-| Keyword                                     | \# Articles |
-|:--------------------------------------------|------------:|
-| Artificial Intelligence                     |          15 |
-| Midterm Elections (2026)                    |          15 |
-| Regulation and Deregulation of Industry     |          15 |
-| Trump, Donald J                             |          15 |
-| Airlines and Airplanes                      |          10 |
-| Anthropic AI LLC                            |          10 |
-| Computer Network Outages                    |          10 |
-| Computer Security                           |          10 |
-| Federal Aviation Administration             |          10 |
-| Nationwide Ground Stops (Aviation)          |          10 |
-| Race and Ethnicity                          |          10 |
-| United States                               |          10 |
-| Abrams, Stacey Y                            |           5 |
-| Air Traffic Control                         |           5 |
-| Akron (Ohio)                                |           5 |
-| Alta, The (Los Angeles, Calif, Gallery)     |           5 |
-| AltaMed Health Services Corp                |           5 |
-| Altman, Samuel H                            |           5 |
-| American Federation of Government Employees |           5 |
-| Amodei, Daniela                             |           5 |
+| Keyword                               | \# Articles |
+|:--------------------------------------|------------:|
+| United States Politics and Government |          20 |
+| Trump, Donald J                       |          15 |
+| Democratic Party                      |          10 |
+| vis-design                            |          10 |
+| Actors and Actresses                  |           5 |
+| Andrews, Annie (1980- )               |           5 |
+| Artificial Intelligence               |           5 |
+| Bombs and Explosives                  |           5 |
+| Books and Literature                  |           5 |
+| Cannabis Foods and Products           |           5 |
+| Capote, Truman                        |           5 |
+| Central Intelligence Agency           |           5 |
+| Chandler, Raymond                     |           5 |
+| China                                 |           5 |
+| Clayton, Walter J                     |           5 |
+| Communist Party of China              |           5 |
+| Computer Chips                        |           5 |
+| Content Type: Personal Profile        |           5 |
+| Disabilities                          |           5 |
+| Drug Abuse and Traffic                |           5 |
