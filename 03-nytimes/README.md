@@ -5,7 +5,7 @@ The following is an example of how to use the [NYTimes
 API](https://developer.nytimes.com/) to get a list of articles related
 to a particular term. Here we are searching articles that include the
 term `"health"`, and that were published up to seven days ago since
-2026-11-23.
+2026-11-30.
 
 ``` r
 # Preparing a function to use the GET method with the NYTimes API
@@ -83,25 +83,25 @@ colnames(tab) <- c("Keyword", "# Articles")
 knitr::kable(tab, row.names = FALSE)
 ```
 
-| Keyword                               | \# Articles |
-|:--------------------------------------|------------:|
-| United States Politics and Government |          20 |
-| Trump, Donald J                       |          15 |
-| Democratic Party                      |          10 |
-| vis-design                            |          10 |
-| Actors and Actresses                  |           5 |
-| Andrews, Annie (1980- )               |           5 |
-| Artificial Intelligence               |           5 |
-| Bombs and Explosives                  |           5 |
-| Books and Literature                  |           5 |
-| Cannabis Foods and Products           |           5 |
-| Capote, Truman                        |           5 |
-| Central Intelligence Agency           |           5 |
-| Chandler, Raymond                     |           5 |
-| China                                 |           5 |
-| Clayton, Walter J                     |           5 |
-| Communist Party of China              |           5 |
-| Computer Chips                        |           5 |
-| Content Type: Personal Profile        |           5 |
-| Disabilities                          |           5 |
-| Drug Abuse and Traffic                |           5 |
+| Keyword                             | \# Articles |
+|:------------------------------------|------------:|
+| Artificial Intelligence             |          10 |
+| Houthis                             |          10 |
+| Poverty                             |          10 |
+| Saudi Arabia                        |          10 |
+| Yemen                               |          10 |
+| Aden (Yemen)                        |           5 |
+| Allergies                           |           5 |
+| American Journalism Project         |           5 |
+| Anthropic AI LLC                    |           5 |
+| Beach Boys                          |           5 |
+| Catholic Charities                  |           5 |
+| Children’s Aid                      |           5 |
+| Content Type: Personal Profile      |           5 |
+| Copyrights and Copyright Violations |           5 |
+| Crossword Puzzles                   |           5 |
+| Cuban, Mark                         |           5 |
+| Deaths (Obituaries)                 |           5 |
+| Defense and Military Forces         |           5 |
+| Disease Rates                       |           5 |
+| Drugs (Pharmaceuticals)             |           5 |
