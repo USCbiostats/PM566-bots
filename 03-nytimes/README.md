@@ -5,7 +5,7 @@ The following is an example of how to use the [NYTimes
 API](https://developer.nytimes.com/) to get a list of articles related
 to a particular term. Here we are searching articles that include the
 term `"health"`, and that were published up to seven days ago since
-2026-11-30.
+2026-12-07.
 
 ``` r
 # Preparing a function to use the GET method with the NYTimes API
@@ -83,25 +83,25 @@ colnames(tab) <- c("Keyword", "# Articles")
 knitr::kable(tab, row.names = FALSE)
 ```
 
-| Keyword                             | \# Articles |
-|:------------------------------------|------------:|
-| Artificial Intelligence             |          10 |
-| Houthis                             |          10 |
-| Poverty                             |          10 |
-| Saudi Arabia                        |          10 |
-| Yemen                               |          10 |
-| Aden (Yemen)                        |           5 |
-| Allergies                           |           5 |
-| American Journalism Project         |           5 |
-| Anthropic AI LLC                    |           5 |
-| Beach Boys                          |           5 |
-| Catholic Charities                  |           5 |
-| Children’s Aid                      |           5 |
-| Content Type: Personal Profile      |           5 |
-| Copyrights and Copyright Violations |           5 |
-| Crossword Puzzles                   |           5 |
-| Cuban, Mark                         |           5 |
-| Deaths (Obituaries)                 |           5 |
-| Defense and Military Forces         |           5 |
-| Disease Rates                       |           5 |
-| Drugs (Pharmaceuticals)             |           5 |
+| Keyword                               | \# Articles |
+|:--------------------------------------|------------:|
+| United States Politics and Government |          20 |
+| Democratic Party                      |          15 |
+| New York City                         |          10 |
+| New York State                        |          10 |
+| Schumer, Charles E                    |          10 |
+| Senate                                |          10 |
+| American Civil Liberties Union        |           5 |
+| Asian-Americans                       |           5 |
+| Assaults                              |           5 |
+| Baraka, Ras                           |           5 |
+| Birth Rates                           |           5 |
+| Brooklyn (NYC)                        |           5 |
+| Brooklyn Bridge (NYC)                 |           5 |
+| Chinese-Americans                     |           5 |
+| Commuting                             |           5 |
+| Cookies                               |           5 |
+| Cooking and Cookbooks                 |           5 |
+| Data Centers                          |           5 |
+| Davenport, Jennifer (1975- )          |           5 |
+| Delaney Hall (Newark, NJ)             |           5 |
